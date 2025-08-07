@@ -1,0 +1,1 @@
+<footer class="ft">Copyright@ 2025 --- WhatsApp: 08143098010</footer>
